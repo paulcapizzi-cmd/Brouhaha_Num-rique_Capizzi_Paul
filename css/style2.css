@@ -1,0 +1,109 @@
+
+
+body {
+  width: 900px;
+  display: grid;
+  /* grid-template-columns: repeat(10, 400px); */
+  grid-template-columns: repeat(10, 0px); /*nbr + taille collones*/
+  gap: 0px; /*gouttières */
+  grid-auto-rows: 70px; /*hauteurs des lignes */
+
+  line-height: 112px;
+
+  background-color: rgb(0, 0, 0);
+  animation-delay: 4s;
+  animation-iteration-count: infinite;
+    animation-name: couleurfond; /*renseigner ici le nom de l'anim*/
+    animation-duration: 10s; /*durée totale d'une itération de l'animation en seconde*/
+    animation-direction: alternate;
+      writing-mode: vertical-rl;
+
+
+
+}
+
+
+@font-face {
+  font-family: "astloch"; /*choix du mot clef */
+  src: url("../Astloch-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "leviathan"; /*choix du mot clef */
+  src: url("../LeviathanBig-0K8d.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "gilgonp"; /*choix du mot clef */
+  src: url("../GILGONP_.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "entlayrb"; /*choix du mot clef */
+  src: url("../entlayrb.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+main{
+    display : none;
+}
+
+
+.petit{
+    font-size:20px;
+    color: rgb(179, 225, 255);
+    z-index: 8;
+    font-family : "entlayrb";
+    animation: 60s linear 1s infinite running slide-in;
+    filter:blur(1px)
+}
+
+.moyen{
+    font-size:40px;
+    color: rgba(115, 169, 204, 0.418);
+    z-index: 7;
+    font-family : "entlayrb";
+    animation: 100s linear 1s infinite running slide-in;
+    filter:blur(2px);
+}
+
+.grand{
+    font-size:60px;
+    color: rgba(39, 85, 121, 0.418);
+    z-index: 6;
+    font-family : "entlayrb";
+    opacity:40;
+    animation: 160s linear 1s infinite running slide-in;
+    filter:blur(3px);
+}
+
+.geant{
+    font-size:100px;
+    color: rgba(15, 42, 65, 0.418);
+    z-index: 5;
+    font-family : "entlayrb";
+    opacity:20;
+    animation: 240s linear 1s infinite running slide-in;
+    filter:blur(5px);
+}
+
+
+@keyframes slide-in { 
+  from {
+   translate:150vw 0;
+  }
+
+  to {
+    translate: 0 0;
+  }
+}
+
+header {
+  writing-mode: horizontal-tb;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0);
+  z-index: 100;
+  padding: 10px;
+}

@@ -1,0 +1,199 @@
+
+
+body {
+  width: 900px;
+  display: grid;
+  /* grid-template-columns: repeat(10, 400px); */
+  grid-template-columns: repeat(20, 100px); /*nbr + taille collones*/
+  gap: 10px; /*gouttières */
+  grid-auto-rows: 70px; /*hauteurs des lignes */
+
+  background-color: rgb(255, 255, 255);
+  animation: bgcouleur 10s linear alternate infinite;
+
+
+
+}
+
+
+@font-face {
+  font-family: "astloch"; /*choix du mot clef */
+  src: url("../Astloch-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "classic"; /*choix du mot clef */
+  src: url("../Classic\ Sketches.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "gilgonp"; /*choix du mot clef */
+  src: url("../GILGONP_.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "entlayrb"; /*choix du mot clef */
+  src: url("../entlayrb.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "glagolista"; /*choix du mot clef */
+  src: url("../Glagolitsa.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "hieroglify"; /*choix du mot clef */
+  src: url("../Hieroglify.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "lrtalism"; /*choix du mot clef */
+  src: url("../LRTALISM.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "moon"; /*choix du mot clef */
+  src: url("../moon_phases.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "snowflake"; /*choix du mot clef */
+  src: url("../DH_snowflakes.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+main{
+    display : none;
+}
+
+
+.A{
+    color: rgba(123, 235, 255, 0.404);
+    animation: taille, couleurA 10s ease-in-out alternate infinite;
+    font-family : "snowflake";
+    filter: contrast(4);
+    mix-blend-mode: screen;
+    font-size: 60px;
+    z-index: 10;
+}
+
+.B{
+    color: rgba(126, 186, 255, 0.466);
+    animation: flou, couleurB 10s linear alternate infinite;
+  font-family : "glagolista";
+  mix-blend-mode: multiply;
+  z-index: 9;
+  writing-mode: sideways-rl;
+
+}
+
+.C{
+    color: rgba(0, 68, 255, 0.247);
+    animation: flou, couleurC 10s linear alternate infinite;
+    font-size: 30px;
+    mix-blend-mode: multiply;
+    font-family : "lrtalism";
+    z-index: 8;
+}
+
+
+.D{
+    color: rgb(165, 117, 255);
+    animation: flou, couleurD 10s linear alternate infinite;
+    font-family : "hieroglify";
+    mix-blend-mode: multiply;
+    z-index: 7;
+}
+
+.E{
+    color: rgba(34, 76, 104, 0.445);
+    animation: flou,couleurE 10s linear alternate infinite;
+    font-family : "classic";
+    mix-blend-mode: overlay;
+    text-transform: uppercase;
+    z-index: 6;
+}
+
+.F{
+    color: rgb(165, 149, 236);
+    animation: flou,couleurF 10s linear alternate infinite;
+    font-family : "hieroglify";
+    font-size: 100px;
+    mix-blend-mode: overlay;
+    z-index:5;
+}
+
+@keyframes flou {
+  0%   { filter: blur(0px); }
+  10%   { filter: blur(0px); }
+  90%  { filter: blur(10px); }
+  100% { filter: blur(30px); }
+}
+
+
+@keyframes taille {
+   0%  {transform: scaleY(1);}
+   10% {transform: scaleY(1);}
+   90% {transform: scaleY(2);}
+  100% {transform: scaleY(2);}
+}
+
+@keyframes couleurA {
+   0%  {color: rgba(255, 176, 123, 0.404);}
+   10% {color: rgba(255, 176, 123, 0.404);}
+   90% {color: rgba(123, 235, 255, 0.404);}
+  100% {color: rgba(123, 235, 255, 0.404);}
+}
+
+@keyframes couleurB {
+   0%  {color: rgba(255, 126, 169, 0.466);}
+   10% {color: rgba(255, 126, 169, 0.466);}
+   90% {color: rgba(126, 186, 255, 0.466);}
+  100% {color: rgba(126, 186, 255, 0.466);}
+}
+
+@keyframes couleurC {
+   0%  {color: rgba(255, 0, 0, 0.247);}
+   10% {color: rgba(255, 0, 0, 0.247);}
+   90% {color: rgba(0, 68, 255, 0.247);}
+  100% {color: rgba(0, 68, 255, 0.247);}
+}
+
+@keyframes couleurD {
+   0%  {color: rgb(255, 184, 117);}
+   10% {color: rgb(255, 184, 117);}
+   90% {color: rgb(165, 117, 255);}
+  100% {color: rgb(165, 117, 255);}
+}
+
+@keyframes couleurE {
+   0%  {color: rgba(104, 34, 34, 0.445);}
+   10% {color: rgba(104, 34, 34, 0.445);}
+   90% {color: rgba(34, 76, 104, 0.445);}
+  100% {color: rgba(34, 76, 104, 0.445);}
+}
+
+@keyframes couleurF {
+   0%  {color: rgb(20, 8, 66);}
+   10% {color: rgb(20, 8, 66);}
+   90% {color: rgb(165, 149, 236);}
+  100% {color: rgb(165, 149, 236);}
+}
+
+
+@keyframes bgcouleur {
+   0%  {background-color: #ffe8de;}
+   10% {background-color:#ffe8de;}
+   90% {background-color: #d4f6ff;}
+  100% {background-color: #daf8ff;}
+}
+
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0);
+  z-index: 100;
+  padding: 10px;
+}

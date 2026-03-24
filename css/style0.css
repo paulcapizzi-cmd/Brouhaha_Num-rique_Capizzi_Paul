@@ -1,0 +1,121 @@
+
+
+body {
+  width: 100%;
+  display: grid;
+  /* grid-template-columns: repeat(10, 400px); */
+  grid-template-columns: repeat(5, 1fr); /*nbr + taille collones*/
+  gap: 10px; /*gouttières */
+  grid-auto-rows: 70px; /*hauteurs des lignes */
+
+  background-color: black;
+  
+
+
+
+}
+
+
+@font-face {
+  font-family: "astloch"; /*choix du mot clef */
+  src: url("../Astloch-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "leviathan"; /*choix du mot clef */
+  src: url("../LeviathanBig-0K8d.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "gilgonp"; /*choix du mot clef */
+  src: url("../GILGONP_.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "entlayrb"; /*choix du mot clef */
+  src: url("../entlayrb.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "argflahm"; /*choix du mot clef */
+  src: url("../Argflahm.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "kingjola"; /*choix du mot clef */
+  src: url("../kingJola.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "monarchi"; /*choix du mot clef */
+  src: url("../MONARCHI.TTF");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "fancycard"; /*choix du mot clef */
+  src: url("../Fancy Card Text.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+
+main{
+    display : none;
+}
+
+
+.flou{
+    color: rgb(255, 255, 255);
+  font-family : "monarchi";
+  text-transform: uppercase;
+  font-size: 100;
+
+  z-index: 7;
+}
+
+.orange{
+    color: rgb(255, 183, 155);
+    font-family : "kingjola";
+    text-transform: uppercase;
+    font-size:300px;
+    writing-mode: vertical-lr;
+
+  z-index: 8;
+
+}
+
+.blanc{
+    color: rgb(70, 19, 19);
+    font-family : "argflahm";
+    text-transform: uppercase;
+
+    z-index: 9;
+}
+
+
+.bordeau{
+    color: rgb(187, 53, 53);
+    font-family : "fancycard";
+    text-transform: uppercase;
+    mix-blend-mode:multiply;
+    font-size:150px;
+    z-index:10;
+
+    grid-column: span 2;
+    grid-row: span 2;
+    padding: 20px;
+    align-self: center;
+}
+
+/* .bordeau:nth-of-type(1) { grid-column: 1 / span 4; }
+.bordeau:nth-of-type(2) { grid-column: 37 / span 4; }
+.bordeau:nth-of-type(3) { grid-column: 1 / span 4; }
+.bordeau:nth-of-type(4) { grid-column: 37 / span 4; } */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0);
+  z-index: 100;
+  padding: 10px;
+}
